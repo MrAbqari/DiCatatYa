@@ -1,0 +1,38 @@
+# Environment variables & API keys
+.env
+.env.*
+!.env.example
+
+# Google Service Account & credentials
+credentials.json
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Local database (contains user_id & spreadsheet_id)
+database_bot.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Temporary uploaded photos (receipts / bank screenshots)
+temp_*.jpg
+temp_*.jpeg
+temp_*.png
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

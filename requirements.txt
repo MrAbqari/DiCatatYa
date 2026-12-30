@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+gspread
+google-genai
+pillow
+python-dotenv
+flask
